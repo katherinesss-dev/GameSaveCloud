@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameSaveCloud — Smart Cloud Save Manager for PC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-dot"></span>
+      <span>GameSaveCloud</span>
+      <span class="version-pill">v2.0.0</span>
+    </div>
+    <div class="nav-links">
+      <a href="#features" data-en="Features" data-es="Características">Features</a>
+      <a href="#screenshots" data-en="Screenshots" data-es="Capturas">Screenshots</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
+      <button id="lang-btn" class="btn-lang" onclick="toggleLang()">ES / EN</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <div class="status-badge" data-en="✨ Windows 10 / 11 • Free & Lightweight" data-es="✨ Windows 10 / 11 • Gratis y Ligero">
+        ✨ Windows 10 / 11 • Free & Lightweight
+      </div>
+      <h1 data-en="Never lose your game progress again." data-es="No vuelvas a perder el progreso de tus partidas.">
+        Never lose your game progress again.
+      </h1>
+      <p class="hero-sub" data-en="A smart, modern desktop manager that automatically backs up your PC game saves to Google Drive, OneDrive, MEGA, Dropbox, or local drives." data-es="Un gestor moderno e inteligente para Windows que respalda automáticamente tus partidas en Google Drive, OneDrive, MEGA, Dropbox o discos locales.">
+        A smart, modern desktop manager that automatically backs up your PC game saves to Google Drive, OneDrive, MEGA, Dropbox, or local drives.
+      </p>
+
+      <div class="hero-cta">
+        <a href="https://github.com" target="_blank" class="btn-primary" data-en="⬇ Download v2.0.0 (Windows)" data-es="⬇ Descargar v2.0.0 (Windows)">
+          ⬇ Download v2.0.0 (Windows)
+        </a>
+        <a href="https://ko-fi.com" target="_blank" class="btn-kofi" data-en="☕ Support on Ko-fi" data-es="☕ Apoyar en Ko-fi">
+          ☕ Support on Ko-fi
+        </a>
+      </div>
+      <p class="release-note" data-en="No installation required • Protected with native Nuitka binary compilation" data-es="No requiere instalación • Compilado nativamente para máximo rendimiento">
+        No installation required • Protected with native Nuitka binary compilation
+      </p>
+    </div>
+
+    <div class="hero-preview">
+      <img src="https://github.com" alt="GameSaveCloud Library" />
+    </div>
+  </header>
+
+  <section id="features" class="section">
+    <h2 class="section-title" data-en="Built for PC Gamers" data-es="Diseñado para Gamers de PC">Built for PC Gamers</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="f-icon">🎨</div>
+        <h3 data-en="Platform-Style UI & 3 Themes" data-es="Interfaz Moderna y 3 Temas">Platform-Style UI & 3 Themes</h3>
+        <p data-en="Dynamic Ambient Glow adapts to your game covers. Switch anytime between Obsidian Glass, Steam Deep Blue, and OLED Pure Black." data-es="El efecto Ambient Glow se adapta a tus portadas. Cambia entre Obsidian Glass, Steam Deep Blue y OLED Negro Puro.">
+          Dynamic Ambient Glow adapts to your game covers. Switch anytime between Obsidian Glass, Steam Deep Blue, and OLED Pure Black.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="f-icon">🛡️</div>
+        <h3 data-en="Anti-Corruption Shield" data-es="Escudo Anti-Corrupción">Anti-Corruption Shield</h3>
+        <p data-en="Detects sudden save size drops before uploading and pauses automatically so an empty or corrupted file never overwrites your real progress." data-es="Detecta caídas bruscas de tamaño antes de subir y pausa el respaldo para que un archivo vacío nunca sobrescriba tu avance real.">
+          Detects sudden save size drops before uploading and pauses automatically so an empty or corrupted file never overwrites your real progress.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="f-icon">☁️</div>
+        <h3 data-en="Multi-Cloud & Local Sync" data-es="Soporte Multi-Nube y Local">Multi-Cloud & Local Sync</h3>
+        <p data-en="Direct Google Drive integration plus seamless folder syncing for OneDrive, MEGA, Dropbox, and external USB drives." data-es="Integración directa con Google Drive además de sincronización con carpetas de OneDrive, MEGA, Dropbox y discos externos.">
+          Direct Google Drive integration plus seamless folder syncing for OneDrive, MEGA, Dropbox, and external USB drives.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="f-icon">🔔</div>
+        <h3 data-en="Smart 20s Floating Toast" data-es="Toast Inteligente de 20s">Smart 20s Floating Toast</h3>
+        <p data-en="When closing a game, choose to create a new milestone backup, overwrite the latest slot, or discard if you only opened the main menu." data-es="Al cerrar un juego, elige si crear una copia nueva, sobrescribir la última o descartar si solo entraste al menú principal.">
+          When closing a game, choose to create a new milestone backup, overwrite the latest slot, or discard if you only opened the main menu.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="f-icon">📌</div>
+        <h3 data-en="Pinned Backups & History" data-es="Historial y Copias Fijadas">Pinned Backups & History</h3>
+        <p data-en="Keeps 3 rolling backups per game and lets you pin key milestones so they are never deleted automatically." data-es="Conserva 3 copias rotativas por juego y permite fijar puntos clave con candado para que nunca se borren.">
+          Keeps 3 rolling backups per game and lets you pin key milestones so they are never deleted automatically.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="f-icon">🔍</div>
+        <h3 data-en="1-Click Save Auto-Detect" data-es="Detección Rápida (1-Clic)">1-Click Save Auto-Detect</h3>
+        <p data-en="Automatically scans common PC and emulator directories to import your games and save folders in seconds." data-es="Escanea carpetas comunes de PC y emuladores para importar tus juegos y partidas en segundos.">
+          Automatically scans common PC and emulator directories to import your games and save folders in seconds.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="section">
+    <h2 class="section-title" data-en="Inside the App" data-es="Por dentro de la App">Inside the App</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://github.com" alt="Steam Hero Detail View" />
+        <span data-en="Steam Hero Detail & Backup Timeline" data-es="Vista Panorámica Steam Hero e Historial">Steam Hero Detail & Backup Timeline</span>
+      </div>
+      <div class="gallery-item">
+        <img src="https://github.com" alt="Settings and Multi-Cloud" />
+        <span data-en="Multi-Cloud & Theme Settings" data-es="Ajustes de Nube y Temas Visuales">Multi-Cloud & Theme Settings</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="support-banner">
+    <h2 data-en="Enjoying GameSaveCloud?" data-es="¿Te gusta GameSaveCloud?">Enjoying GameSaveCloud?</h2>
+    <p data-en="GameSaveCloud is free for everyone. If it saved your progress and you'd like to support future updates (like v3.0 Multi-PC Sync), consider buying me a coffee!" data-es="GameSaveCloud es gratis para todos. Si protegió tus partidas y quieres apoyar futuras actualizaciones (como la sincronización Multi-PC en v3.0), ¡invítame un café!">
+      GameSaveCloud is free for everyone. If it saved your progress and you'd like to support future updates (like v3.0 Multi-PC Sync), consider buying me a coffee!
+    </p>
+    <a href="https://ko-fi.com" target="_blank" class="btn-kofi large" data-en="☕ Buy me a coffee on Ko-fi" data-es="☕ Invítame un café en Ko-fi">
+      ☕ Buy me a coffee on Ko-fi
+    </a>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Katherieness (katherinesss-dev) • GameSaveCloud</p>
+    <div class="footer-links">
+      <a href="https://github.com" target="_blank" data-en="Privacy Policy" data-es="Privacidad">Privacy Policy</a>
+      <a href="https://github.com" target="_blank" data-en="Terms & EULA" data-es="Términos y EULA">Terms & EULA</a>
+    </div>
+  </footer>
+
+  <script>
+    let currentLang = "en";
+    function toggleLang() {
+      currentLang = currentLang === "en" ? "es" : "en";
+      document.querySelectorAll("[data-en]").forEach(el => {
+        el.textContent = el.getAttribute(`data-${currentLang}`);
+      });
+    }
+  </script>
+</body>
+</html>
